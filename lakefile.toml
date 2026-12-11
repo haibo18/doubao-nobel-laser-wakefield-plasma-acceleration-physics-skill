@@ -1,0 +1,8 @@
+[package]
+name = "doubao-nobel-laser-wakefield-plasma-acceleration-physics-skill"
+version = "0.1.0"
+lean_lib = "NobelDaily"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
